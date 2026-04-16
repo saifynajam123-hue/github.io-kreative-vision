@@ -1,0 +1,775 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kreative Vision - Sponsorship Proposal 2026</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            gold: '#C5A059',
+                            navy: '#1A2A44',
+                            light: '#F3F4F6'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+        
+        html { scroll-behavior: smooth; }
+        body { font-family: 'Inter', sans-serif; }
+        
+        .glass-card {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        
+        .section-title {
+            position: relative;
+            display: inline-block;
+            margin-bottom: 2rem;
+        }
+        
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 0;
+            width: 60px;
+            height: 4px;
+            background: #C5A059;
+        }
+
+        .lang-switch {
+            transition: all 0.3s ease;
+        }
+        
+        /* Custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #f1f1f1;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #C5A059;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #1A2A44;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800 antialiased">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-brand-navy/95 backdrop-blur-md shadow-lg transition-all duration-300" id="navbar">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex-shrink-0 flex items-center gap-3">
+                    <img src="https://image.qwenlm.ai/public_source/2136aacd-ac21-4bc5-b6b3-f52ee26d8791/1f333a8f9-ac7c-47fd-8904-0134ed717cb8.png" alt="Logo" class="h-12 w-auto">
+                </div>
+                
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#intro" class="text-gray-300 hover:text-brand-gold transition-colors text-sm font-medium" data-i18n="nav_intro">Introduction</a>
+                    <a href="#concept" class="text-gray-300 hover:text-brand-gold transition-colors text-sm font-medium" data-i18n="nav_concept">Concept</a>
+                    <a href="#packages" class="text-gray-300 hover:text-brand-gold transition-colors text-sm font-medium" data-i18n="nav_packages">Packages</a>
+                    <a href="#contact" class="bg-brand-gold text-brand-navy px-5 py-2 rounded-full font-bold hover:bg-white transition-colors text-sm" data-i18n="nav_contact">Contact Us</a>
+                    
+                    <!-- Language Toggle -->
+                    <button onclick="toggleLanguage()" class="flex items-center gap-2 bg-white/10 px-3 py-1.5 rounded-lg hover:bg-white/20 transition">
+                        <i class="fas fa-globe text-brand-gold"></i>
+                        <span id="current-lang" class="text-white text-xs font-bold">EN</span>
+                    </button>
+                </div>
+
+                <!-- Mobile menu button -->
+                <div class="md:hidden flex items-center">
+                    <button onclick="toggleMobileMenu()" class="text-gray-300 hover:text-white focus:outline-none">
+                        <i class="fas fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-brand-navy border-t border-gray-700">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="#intro" class="block px-3 py-2 text-gray-300 hover:text-white hover:bg-gray-700 rounded-md" data-i18n="nav_intro">Introduction</a>
+                <a href="#concept" class="block px-3 py-2 text-gray-300 hover:text-white hover:bg-gray-700 rounded-md" data-i18n="nav_concept">Concept</a>
+                <a href="#packages" class="block px-3 py-2 text-gray-300 hover:text-white hover:bg-gray-700 rounded-md" data-i18n="nav_packages">Packages</a>
+                <a href="#contact" class="block px-3 py-2 text-brand-gold font-bold" data-i18n="nav_contact">Contact Us</a>
+                <button onclick="toggleLanguage()" class="w-full text-left px-3 py-2 text-gray-300 hover:text-white">
+                    <span id="mobile-lang-text">Switch Language</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="relative h-screen flex items-center justify-center overflow-hidden">
+        <div class="absolute inset-0 z-0">
+            <img src="https://image.qwenlm.ai/public_source/2136aacd-ac21-4bc5-b6b3-f52ee26d8791/15de729ab-2107-4281-bdd1-9c0724600535.png" alt="Hero Background" class="w-full h-full object-cover">
+            <div class="absolute inset-0 bg-gradient-to-b from-brand-navy/80 via-brand-navy/60 to-gray-50"></div>
+        </div>
+        
+        <div class="relative z-10 text-center px-4 max-w-4xl mx-auto mt-16">
+            <span class="inline-block py-1 px-3 rounded-full bg-brand-gold/20 border border-brand-gold text-brand-gold text-sm font-semibold mb-6 backdrop-blur-sm animate-pulse">
+                SPONSORSHIP PROPOSAL 2026
+            </span>
+            <h1 class="text-5xl md:text-7xl font-bold text-white mb-6 leading-tight">
+                <span class="text-brand-gold">Kreative</span> Vision
+            </h1>
+            <p class="text-xl md:text-2xl text-gray-200 mb-8 font-light" data-i18n="hero_tagline">
+                Where Business Meets Pleasure
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="#packages" class="bg-brand-gold text-brand-navy px-8 py-4 rounded-full font-bold text-lg hover:bg-white hover:scale-105 transition-all shadow-lg shadow-brand-gold/30" data-i18n="btn_packages">
+                    View Packages
+                </a>
+                <a href="#intro" class="bg-transparent border-2 border-white text-white px-8 py-4 rounded-full font-bold text-lg hover:bg-white hover:text-brand-navy transition-all" data-i18n="btn_learn_more">
+                    Learn More
+                </a>
+            </div>
+        </div>
+        
+        <div class="absolute bottom-10 left-1/2 transform -translate-x-1/2 animate-bounce text-white/50">
+            <i class="fas fa-chevron-down text-2xl"></i>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 space-y-32">
+
+        <!-- 1. Introduction -->
+        <section id="intro" class="grid md:grid-cols-2 gap-12 items-center">
+            <div class="order-2 md:order-1">
+                <h2 class="text-3xl md:text-4xl font-bold text-brand-navy mb-6 section-title" data-i18n="sec_intro_title">Show Introduction</h2>
+                <p class="text-lg text-gray-600 mb-6 leading-relaxed" data-i18n="intro_desc">
+                    Kreative Vision is a groundbreaking entertainment and business promotion show that combines travel, food, networking, and digital marketing in one unique package.
+                </p>
+                <ul class="space-y-4">
+                    <li class="flex items-start gap-3">
+                        <i class="fas fa-check-circle text-brand-gold mt-1"></i>
+                        <span class="text-gray-700" data-i18n="intro_point_1">10 Business Owner Families</span>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <i class="fas fa-check-circle text-brand-gold mt-1"></i>
+                        <span class="text-gray-700" data-i18n="intro_point_2">New Picnic/Farmhouse Location</span>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <i class="fas fa-check-circle text-brand-gold mt-1"></i>
+                        <span class="text-gray-700" data-i18n="intro_point_3">Food & Entertainment</span>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <i class="fas fa-check-circle text-brand-gold mt-1"></i>
+                        <span class="text-gray-700" data-i18n="intro_point_4">Business Showcases & Social Media Promotion</span>
+                    </li>
+                </ul>
+            </div>
+            <div class="order-1 md:order-2 relative group">
+                <div class="absolute -inset-4 bg-brand-gold/20 rounded-2xl blur-lg group-hover:bg-brand-gold/30 transition duration-500"></div>
+                <img src="https://image.qwenlm.ai/public_source/2136aacd-ac21-4bc5-b6b3-f52ee26d8791/10ab70ffb-08a9-42de-9fee-19aca0967852.png" alt="Networking" class="relative rounded-2xl shadow-2xl w-full object-cover h-[400px]">
+            </div>
+        </section>
+
+        <!-- 2. Concept Overview -->
+        <section id="concept" class="bg-white rounded-3xl p-8 md:p-12 shadow-xl border border-gray-100">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold text-brand-navy mb-4 section-title" data-i18n="sec_concept_title">Concept Overview</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto" data-i18n="concept_desc">
+                    Unlike traditional business shows, Kreative Vision breaks the monotony of boardrooms. We bring business owners together in relaxed, enjoyable environments.
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+                <div class="text-center p-6 bg-gray-50 rounded-xl hover:shadow-md transition">
+                    <div class="w-12 h-12 bg-brand-navy text-brand-gold rounded-full flex items-center justify-center mx-auto mb-4 text-xl">
+                        <i class="fas fa-car-side"></i>
+                    </div>
+                    <h3 class="font-bold text-brand-navy mb-2" data-i18n="concept_card_1_title">Journey</h3>
+                    <p class="text-sm text-gray-500" data-i18n="concept_card_1_desc">Convoy travel to destination</p>
+                </div>
+                <div class="text-center p-6 bg-gray-50 rounded-xl hover:shadow-md transition">
+                    <div class="w-12 h-12 bg-brand-navy text-brand-gold rounded-full flex items-center justify-center mx-auto mb-4 text-xl">
+                        <i class="fas fa-utensils"></i>
+                    </div>
+                    <h3 class="font-bold text-brand-navy mb-2" data-i18n="concept_card_2_title">Food & Fun</h3>
+                    <p class="text-sm text-gray-500" data-i18n="concept_card_2_desc">BBQ, meals, entertainment</p>
+                </div>
+                <div class="text-center p-6 bg-gray-50 rounded-xl hover:shadow-md transition">
+                    <div class="w-12 h-12 bg-brand-navy text-brand-gold rounded-full flex items-center justify-center mx-auto mb-4 text-xl">
+                        <i class="fas fa-briefcase"></i>
+                    </div>
+                    <h3 class="font-bold text-brand-navy mb-2" data-i18n="concept_card_3_title">Business</h3>
+                    <p class="text-sm text-gray-500" data-i18n="concept_card_3_desc">2-3 min owner presentations</p>
+                </div>
+                <div class="text-center p-6 bg-gray-50 rounded-xl hover:shadow-md transition">
+                    <div class="w-12 h-12 bg-brand-navy text-brand-gold rounded-full flex items-center justify-center mx-auto mb-4 text-xl">
+                        <i class="fas fa-share-alt"></i>
+                    </div>
+                    <h3 class="font-bold text-brand-navy mb-2" data-i18n="concept_card_4_title">Social Media</h3>
+                    <p class="text-sm text-gray-500" data-i18n="concept_card_4_desc">Live posts & WhatsApp updates</p>
+                </div>
+            </div>
+            
+            <div class="mt-8 flex flex-wrap justify-center gap-4 text-sm font-semibold text-brand-navy bg-brand-light p-4 rounded-lg">
+                <span><i class="far fa-clock mr-2"></i>20-30 Mins Duration</span>
+                <span><i class="far fa-calendar-alt mr-2"></i>Weekly (Every Saturday)</span>
+                <span><i class="fab fa-youtube mr-2"></i>Multi-Platform Release</span>
+            </div>
+        </section>
+
+        <!-- 3. Target Audience & Reach -->
+        <section class="grid md:grid-cols-2 gap-12">
+            <div class="bg-brand-navy text-white rounded-3xl p-8 md:p-12 relative overflow-hidden">
+                <div class="absolute top-0 right-0 w-64 h-64 bg-brand-gold/10 rounded-full blur-3xl -mr-16 -mt-16"></div>
+                <h2 class="text-3xl font-bold mb-8 relative z-10" data-i18n="sec_audience_title">Target Audience</h2>
+                
+                <div class="space-y-6 relative z-10">
+                    <div>
+                        <h4 class="text-brand-gold font-bold mb-2 uppercase text-sm tracking-wider" data-i18n="audience_primary_label">Primary Audience</h4>
+                        <ul class="space-y-2 text-gray-300">
+                            <li class="flex items-center gap-2"><i class="fas fa-dot-circle text-xs"></i> Business Owners (25-55 yrs)</li>
+                            <li class="flex items-center gap-2"><i class="fas fa-dot-circle text-xs"></i> SME Owners & Startup Founders</li>
+                            <li class="flex items-center gap-2"><i class="fas fa-dot-circle text-xs"></i> Freelancers</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="text-brand-gold font-bold mb-2 uppercase text-sm tracking-wider" data-i18n="audience_secondary_label">Secondary Audience</h4>
+                        <ul class="space-y-2 text-gray-300">
+                            <li class="flex items-center gap-2"><i class="fas fa-dot-circle text-xs"></i> Families interested in travel</li>
+                            <li class="flex items-center gap-2"><i class="fas fa-dot-circle text-xs"></i> Young Professionals (18-35)</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-2 gap-4">
+                <div class="bg-white p-6 rounded-2xl shadow-lg border-b-4 border-red-600 flex flex-col justify-center items-center text-center">
+                    <i class="fab fa-youtube text-4xl text-red-600 mb-3"></i>
+                    <span class="text-2xl font-bold text-gray-800">50k+</span>
+                    <span class="text-sm text-gray-500">YouTube Views</span>
+                </div>
+                <div class="bg-white p-6 rounded-2xl shadow-lg border-b-4 border-blue-600 flex flex-col justify-center items-center text-center">
+                    <i class="fab fa-facebook text-4xl text-blue-600 mb-3"></i>
+                    <span class="text-2xl font-bold text-gray-800">20k+</span>
+                    <span class="text-sm text-gray-500">FB Reach</span>
+                </div>
+                <div class="bg-white p-6 rounded-2xl shadow-lg border-b-4 border-pink-500 flex flex-col justify-center items-center text-center">
+                    <i class="fab fa-tiktok text-4xl text-pink-500 mb-3"></i>
+                    <span class="text-2xl font-bold text-gray-800">30k+</span>
+                    <span class="text-sm text-gray-500">TikTok/IG</span>
+                </div>
+                <div class="bg-white p-6 rounded-2xl shadow-lg border-b-4 border-green-500 flex flex-col justify-center items-center text-center">
+                    <i class="fab fa-whatsapp text-4xl text-green-500 mb-3"></i>
+                    <span class="text-2xl font-bold text-gray-800">5k+</span>
+                    <span class="text-sm text-gray-500">Channel Subs</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. Sponsorship Packages (The Core) -->
+        <section id="packages" class="scroll-mt-24">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-brand-navy mb-4" data-i18n="sec_packages_title">Sponsorship Packages</h2>
+                <p class="text-gray-600" data-i18n="sec_packages_subtitle">Choose the level of visibility that suits your brand</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                
+                <!-- Platinum -->
+                <div class="relative bg-white rounded-2xl shadow-2xl overflow-hidden border border-brand-gold transform hover:-translate-y-2 transition duration-300">
+                    <div class="bg-brand-gold text-brand-navy text-center py-3 font-bold uppercase tracking-widest text-sm">
+                        Platinum
+                    </div>
+                    <div class="p-8">
+                        <div class="text-center mb-6">
+                            <span class="block text-3xl font-bold text-gray-900">PKR 500k</span>
+                            <span class="text-sm text-gray-500">/ Month</span>
+                        </div>
+                        <ul class="space-y-3 mb-8 text-sm text-gray-600">
+                            <li class="flex gap-2"><i class="fas fa-check text-brand-gold"></i> <span data-i18n="pkg_plat_1">Exclusive category rights</span></li>
+                            <li class="flex gap-2"><i class="fas fa-check text-brand-gold"></i> <span data-i18n="pkg_plat_2">Logo in all openings/closings</span></li>
+                            <li class="flex gap-2"><i class="fas fa-check text-brand-gold"></i> <span data-i18n="pkg_plat_3">60-sec dedicated ad</span></li>
+                            <li class="flex gap-2"><i class="fas fa-check text-brand-gold"></i> <span data-i18n="pkg_plat_4">Host mention (5+ times)</span></li>
+                            <li class="flex gap-2"><i class="fas fa-check text-brand-gold"></i> <span data-i18n="pkg_plat_5">Access to 10 owners/ep</span></li>
+                            <li class="flex gap-2"><i class="fas fa-check text-brand-gold"></i> <span data-i18n="pkg_plat_6">1 Dedicated Episode/mo</span></li>
+                        </ul>
+                        <a href="#contact" class="block w-full bg-brand-navy text-white text-center py-3 rounded-lg font-bold hover:bg-brand-gold hover:text-brand-navy transition">
+                            <span data-i18n="btn_select">Select Plan</span>
+                        </a>
+                    </div>
+                    <!-- Badge -->
+                    <div class="absolute top-0 right-0 bg-red-500 text-white text-xs font-bold px-3 py-1 rounded-bl-lg">
+                        1 SLOT ONLY
+                    </div>
+                </div>
+
+                <!-- Gold -->
+                <div class="relative bg-white rounded-2xl shadow-xl overflow-hidden border border-gray-200 transform hover:-translate-y-2 transition duration-300">
+                    <div class="bg-gray-800 text-yellow-400 text-center py-3 font-bold uppercase tracking-widest text-sm">
+                        Gold
+                    </div>
+                    <div class="p-8">
+                        <div class="text-center mb-6">
+                            <span class="block text-3xl font-bold text-gray-900">PKR 250k</span>
+                            <span class="text-sm text-gray-500">/ Month</span>
+                        </div>
+                        <ul class="space-y-3 mb-8 text-sm text-gray-600">
+                            <li class="flex gap-2"><i class="fas fa-check text-yellow-500"></i> <span data-i18n="pkg_gold_1">Logo in opening/closing</span></li>
+                            <li class="flex gap-2"><i class="fas fa-check text-yellow-500"></i> <span data-i18n="pkg_gold_2">30-sec ad slot</span></li>
+                            <li class="flex gap-2"><i class="fas fa-check text-yellow-500"></i> <span data-i18n="pkg_gold_3">Host mention (3x)</span></li>
+                            <li class="flex gap-2"><i class="fas fa-check text-yellow-500"></i> <span data-i18n="pkg_gold_4">Social media posts (2x/wk)</span></li>
+                            <li class="flex gap-2"><i class="fas fa-check text-yellow-500"></i> <span data-i18n="pkg_gold_5">Access to 5 owners/ep</span></li>
+                        </ul>
+                        <a href="#contact" class="block w-full bg-gray-800 text-white text-center py-3 rounded-lg font-bold hover:bg-yellow-500 hover:text-gray-900 transition">
+                            <span data-i18n="btn_select">Select Plan</span>
+                        </a>
+                    </div>
+                    <div class="absolute top-0 right-0 bg-gray-200 text-gray-600 text-xs font-bold px-3 py-1 rounded-bl-lg">
+                        3 SLOTS
+                    </div>
+                </div>
+
+                <!-- Silver -->
+                <div class="relative bg-white rounded-2xl shadow-xl overflow-hidden border border-gray-200 transform hover:-translate-y-2 transition duration-300">
+                    <div class="bg-gray-300 text-gray-700 text-center py-3 font-bold uppercase tracking-widest text-sm">
+                        Silver
+                    </div>
+                    <div class="p-8">
+                        <div class="text-center mb-6">
+                            <span class="block text-3xl font-bold text-gray-900">PKR 100k</span>
+                            <span class="text-sm text-gray-500">/ Month</span>
+                        </div>
+                        <ul class="space-y-3 mb-8 text-sm text-gray-600">
+                            <li class="flex gap-2"><i class="fas fa-check text-gray-400"></i> <span data-i18n="pkg_silver_1">Logo in closing</span></li>
+                            <li class="flex gap-2"><i class="fas fa-check text-gray-400"></i> <span data-i18n="pkg_silver_2">15-sec ad slot</span></li>
+                            <li class="flex gap-2"><i class="fas fa-check text-gray-400"></i> <span data-i18n="pkg_silver_3">Host mention (2x)</span></li>
+                            <li class="flex gap-2"><i class="fas fa-check text-gray-400"></i> <span data-i18n="pkg_silver_4">Social media (1x/wk)</span></li>
+                            <li class="flex gap-2"><i class="fas fa-check text-gray-400"></i> <span data-i18n="pkg_silver_5">Access to 2 owners/ep</span></li>
+                        </ul>
+                        <a href="#contact" class="block w-full bg-gray-300 text-gray-800 text-center py-3 rounded-lg font-bold hover:bg-gray-400 transition">
+                            <span data-i18n="btn_select">Select Plan</span>
+                        </a>
+                    </div>
+                    <div class="absolute top-0 right-0 bg-gray-100 text-gray-500 text-xs font-bold px-3 py-1 rounded-bl-lg">
+                        5 SLOTS
+                    </div>
+                </div>
+
+                <!-- Bronze -->
+                <div class="relative bg-white rounded-2xl shadow-xl overflow-hidden border border-gray-200 transform hover:-translate-y-2 transition duration-300">
+                    <div class="bg-orange-100 text-orange-800 text-center py-3 font-bold uppercase tracking-widest text-sm">
+                        Bronze
+                    </div>
+                    <div class="p-8">
+                        <div class="text-center mb-6">
+                            <span class="block text-3xl font-bold text-gray-900">PKR 50k</span>
+                            <span class="text-sm text-gray-500">/ Month</span>
+                        </div>
+                        <ul class="space-y-3 mb-8 text-sm text-gray-600">
+                            <li class="flex gap-2"><i class="fas fa-check text-orange-400"></i> <span data-i18n="pkg_bronze_1">Name mention in episode</span></li>
+                            <li class="flex gap-2"><i class="fas fa-check text-orange-400"></i> <span data-i18n="pkg_bronze_2">Social media shoutout</span></li>
+                            <li class="flex gap-2"><i class="fas fa-check text-orange-400"></i> <span data-i18n="pkg_bronze_3">WhatsApp mention</span></li>
+                            <li class="flex gap-2"><i class="fas fa-check text-orange-400"></i> <span data-i18n="pkg_bronze_4">Product gifting opps</span></li>
+                        </ul>
+                        <a href="#contact" class="block w-full bg-orange-100 text-orange-800 text-center py-3 rounded-lg font-bold hover:bg-orange-200 transition">
+                            <span data-i18n="btn_select">Select Plan</span>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- 6. Ideal Categories -->
+        <section class="bg-gray-100 rounded-3xl p-8 md:p-12">
+            <h2 class="text-3xl font-bold text-brand-navy mb-8 text-center" data-i18n="sec_categories_title">Ideal Sponsor Categories</h2>
+            <div class="flex flex-wrap justify-center gap-4">
+                <span class="px-6 py-3 bg-white rounded-full shadow-sm text-gray-700 font-medium hover:text-brand-gold hover:shadow-md transition cursor-default">🚗 Automotive</span>
+                <span class="px-6 py-3 bg-white rounded-full shadow-sm text-gray-700 font-medium hover:text-brand-gold hover:shadow-md transition cursor-default">🍔 Food & Beverage</span>
+                <span class="px-6 py-3 bg-white rounded-full shadow-sm text-gray-700 font-medium hover:text-brand-gold hover:shadow-md transition cursor-default">📱 Telecom</span>
+                <span class="px-6 py-3 bg-white rounded-full shadow-sm text-gray-700 font-medium hover:text-brand-gold hover:shadow-md transition cursor-default">🏠 Real Estate</span>
+                <span class="px-6 py-3 bg-white rounded-full shadow-sm text-gray-700 font-medium hover:text-brand-gold hover:shadow-md transition cursor-default">🏦 Banking/Fintech</span>
+                <span class="px-6 py-3 bg-white rounded-full shadow-sm text-gray-700 font-medium hover:text-brand-gold hover:shadow-md transition cursor-default">👕 Clothing</span>
+                <span class="px-6 py-3 bg-white rounded-full shadow-sm text-gray-700 font-medium hover:text-brand-gold hover:shadow-md transition cursor-default">✈️ Travel & Tourism</span>
+                <span class="px-6 py-3 bg-white rounded-full shadow-sm text-gray-700 font-medium hover:text-brand-gold hover:shadow-md transition cursor-default">💻 Tech & Gadgets</span>
+            </div>
+        </section>
+
+        <!-- 7. Why Sponsor Us -->
+        <section class="grid md:grid-cols-2 gap-12 items-center">
+            <div>
+                <img src="https://image.qwenlm.ai/public_source/2136aacd-ac21-4bc5-b6b3-f52ee26d8791/1f333a8f9-ac7c-47fd-8904-0134ed717cb8.png" alt="Why Us" class="w-full max-w-md mx-auto rounded-2xl shadow-lg opacity-90">
+            </div>
+            <div>
+                <h2 class="text-3xl font-bold text-brand-navy mb-6" data-i18n="sec_why_title">Why Sponsor Us?</h2>
+                <div class="space-y-4">
+                    <div class="flex gap-4">
+                        <div class="flex-shrink-0 w-10 h-10 bg-brand-gold/20 rounded-full flex items-center justify-center text-brand-gold">
+                            <i class="fas fa-bullseye"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-gray-800" data-i18n="why_1_title">Targeted Audience</h4>
+                            <p class="text-sm text-gray-600" data-i18n="why_1_desc">Direct access to business owners and entrepreneurs.</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-4">
+                        <div class="flex-shrink-0 w-10 h-10 bg-brand-gold/20 rounded-full flex items-center justify-center text-brand-gold">
+                            <i class="fas fa-network-wired"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-gray-800" data-i18n="why_2_title">B2B Networking</h4>
+                            <p class="text-sm text-gray-600" data-i18n="why_2_desc">Sponsors meet 40+ business owners monthly.</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-4">
+                        <div class="flex-shrink-0 w-10 h-10 bg-brand-gold/20 rounded-full flex items-center justify-center text-brand-gold">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-gray-800" data-i18n="why_3_title">Measurable Results</h4>
+                            <p class="text-sm text-gray-600" data-i18n="why_3_desc">Analytics and reports provided monthly.</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-4">
+                        <div class="flex-shrink-0 w-10 h-10 bg-brand-gold/20 rounded-full flex items-center justify-center text-brand-gold">
+                            <i class="fas fa-handshake"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-gray-800" data-i18n="why_4_title">Authentic Engagement</h4>
+                            <p class="text-sm text-gray-600" data-i18n="why_4_desc">Real connections, not just views.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 8. Process -->
+        <section class="bg-brand-navy text-white rounded-3xl p-8 md:p-16 relative overflow-hidden">
+             <div class="absolute top-0 left-0 w-full h-full bg-[url('https://www.transparenttextures.com/patterns/cubes.png')] opacity-10"></div>
+             <div class="relative z-10">
+                <h2 class="text-3xl font-bold mb-12 text-center" data-i18n="sec_process_title">Sponsorship Process</h2>
+                
+                <div class="grid md:grid-cols-4 gap-8">
+                    <div class="text-center">
+                        <div class="w-16 h-16 bg-brand-gold text-brand-navy rounded-full flex items-center justify-center text-2xl font-bold mx-auto mb-4 shadow-lg shadow-brand-gold/50">1</div>
+                        <h4 class="font-bold text-lg mb-2" data-i18n="proc_1_title">Contact</h4>
+                        <p class="text-gray-400 text-sm" data-i18n="proc_1_desc">Email or WhatsApp us with interest</p>
+                    </div>
+                    <div class="text-center">
+                        <div class="w-16 h-16 bg-brand-gold text-brand-navy rounded-full flex items-center justify-center text-2xl font-bold mx-auto mb-4 shadow-lg shadow-brand-gold/50">2</div>
+                        <h4 class="font-bold text-lg mb-2" data-i18n="proc_2_title">Meeting</h4>
+                        <p class="text-gray-400 text-sm" data-i18n="proc_2_desc">Presentation & Media Kit</p>
+                    </div>
+                    <div class="text-center">
+                        <div class="w-16 h-16 bg-brand-gold text-brand-navy rounded-full flex items-center justify-center text-2xl font-bold mx-auto mb-4 shadow-lg shadow-brand-gold/50">3</div>
+                        <h4 class="font-bold text-lg mb-2" data-i18n="proc_3_title">Agreement</h4>
+                        <p class="text-gray-400 text-sm" data-i18n="proc_3_desc">Sign contract & finalize payment</p>
+                    </div>
+                    <div class="text-center">
+                        <div class="w-16 h-16 bg-brand-gold text-brand-navy rounded-full flex items-center justify-center text-2xl font-bold mx-auto mb-4 shadow-lg shadow-brand-gold/50">4</div>
+                        <h4 class="font-bold text-lg mb-2" data-i18n="proc_4_title">Activation</h4>
+                        <p class="text-gray-400 text-sm" data-i18n="proc_4_desc">Brand integration begins</p>
+                    </div>
+                </div>
+             </div>
+        </section>
+
+        <!-- 10. Contact -->
+        <section id="contact" class="scroll-mt-24">
+            <div class="bg-white rounded-3xl shadow-2xl overflow-hidden">
+                <div class="grid md:grid-cols-2">
+                    <div class="bg-brand-navy p-12 text-white flex flex-col justify-between">
+                        <div>
+                            <h2 class="text-3xl font-bold mb-6" data-i18n="sec_contact_title">Get In Touch</h2>
+                            <p class="text-gray-300 mb-8" data-i18n="contact_sub">Let's create something amazing together!</p>
+                            
+                            <div class="space-y-6">
+                                <div class="flex items-center gap-4">
+                                    <i class="fas fa-phone-alt text-brand-gold"></i>
+                                    <span>+92-327-2057670</span>
+                                </div>
+                                <div class="flex items-center gap-4">
+                                    <i class="fas fa-envelope text-brand-gold"></i>
+                                    <span>info@kreativevision0.com</span>
+                                </div>
+                                <div class="flex items-center gap-4">
+                                    <i class="fas fa-map-marker-alt text-brand-gold"></i>
+                                    <span>Karachi, Pakistan</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="mt-12">
+                            <h4 class="font-bold mb-4 text-brand-gold">Follow Us</h4>
+                            <div class="flex gap-4">
+                                <a href="#" class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-brand-gold hover:text-brand-navy transition"><i class="fab fa-youtube"></i></a>
+                                <a href="#" class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-brand-gold hover:text-brand-navy transition"><i class="fab fa-facebook-f"></i></a>
+                                <a href="#" class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-brand-gold hover:text-brand-navy transition"><i class="fab fa-instagram"></i></a>
+                                <a href="#" class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-brand-gold hover:text-brand-navy transition"><i class="fab fa-tiktok"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="p-12 bg-gray-50">
+                        <form onsubmit="event.preventDefault(); alert('Thank you! We will contact you soon.');">
+                            <div class="space-y-4">
+                                <div>
+                                    <label class="block text-sm font-medium text-gray-700 mb-1">Name</label>
+                                    <input type="text" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-brand-gold focus:border-transparent outline-none transition" placeholder="Your Name">
+                                </div>
+                                <div>
+                                    <label class="block text-sm font-medium text-gray-700 mb-1">Company</label>
+                                    <input type="text" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-brand-gold focus:border-transparent outline-none transition" placeholder="Company Name">
+                                </div>
+                                <div>
+                                    <label class="block text-sm font-medium text-gray-700 mb-1">Email</label>
+                                    <input type="email" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-brand-gold focus:border-transparent outline-none transition" placeholder="email@example.com">
+                                </div>
+                                <div>
+                                    <label class="block text-sm font-medium text-gray-700 mb-1">Interested Package</label>
+                                    <select class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-brand-gold focus:border-transparent outline-none transition bg-white">
+                                        <option>Platinum</option>
+                                        <option>Gold</option>
+                                        <option>Silver</option>
+                                        <option>Bronze</option>
+                                    </select>
+                                </div>
+                                <button type="submit" class="w-full bg-brand-navy text-white font-bold py-4 rounded-lg hover:bg-brand-gold hover:text-brand-navy transition shadow-lg">
+                                    Send Inquiry
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-400 py-12 border-t border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center gap-6">
+            <div class="text-center md:text-left">
+                <h3 class="text-white font-bold text-xl mb-2">Kreative Vision</h3>
+                <p class="text-sm">© 2026 Kreative Vision. All rights reserved.</p>
+            </div>
+            <div class="flex gap-6 text-sm">
+                <a href="#" class="hover:text-white transition">Privacy Policy</a>
+                <a href="#" class="hover:text-white transition">Terms & Conditions</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script>
+        // Language Data
+        const translations = {
+            en: {
+                nav_intro: "Introduction",
+                nav_concept: "Concept",
+                nav_packages: "Packages",
+                nav_contact: "Contact Us",
+                hero_tagline: "Where Business Meets Pleasure",
+                btn_packages: "View Packages",
+                btn_learn_more: "Learn More",
+                sec_intro_title: "Show Introduction",
+                intro_desc: "Kreative Vision is a groundbreaking entertainment and business promotion show that combines travel, food, networking, and digital marketing in one unique package.",
+                intro_point_1: "10 Business Owner Families",
+                intro_point_2: "New Picnic/Farmhouse Location",
+                intro_point_3: "Food & Entertainment",
+                intro_point_4: "Business Showcases & Social Media Promotion",
+                sec_concept_title: "Concept Overview",
+                concept_desc: "Unlike traditional business shows, Kreative Vision breaks the monotony of boardrooms. We bring business owners together in relaxed, enjoyable environments.",
+                concept_card_1_title: "Journey",
+                concept_card_1_desc: "Convoy travel to destination",
+                concept_card_2_title: "Food & Fun",
+                concept_card_2_desc: "BBQ, meals, entertainment",
+                concept_card_3_title: "Business",
+                concept_card_3_desc: "2-3 min owner presentations",
+                concept_card_4_title: "Social Media",
+                concept_card_4_desc: "Live posts & WhatsApp updates",
+                sec_audience_title: "Target Audience",
+                audience_primary_label: "Primary Audience",
+                audience_secondary_label: "Secondary Audience",
+                sec_packages_title: "Sponsorship Packages",
+                sec_packages_subtitle: "Choose the level of visibility that suits your brand",
+                pkg_plat_1: "Exclusive category rights",
+                pkg_plat_2: "Logo in all openings/closings",
+                pkg_plat_3: "60-sec dedicated ad",
+                pkg_plat_4: "Host mention (5+ times)",
+                pkg_plat_5: "Access to 10 owners/ep",
+                pkg_plat_6: "1 Dedicated Episode/mo",
+                pkg_gold_1: "Logo in opening/closing",
+                pkg_gold_2: "30-sec ad slot",
+                pkg_gold_3: "Host mention (3x)",
+                pkg_gold_4: "Social media posts (2x/wk)",
+                pkg_gold_5: "Access to 5 owners/ep",
+                pkg_silver_1: "Logo in closing",
+                pkg_silver_2: "15-sec ad slot",
+                pkg_silver_3: "Host mention (2x)",
+                pkg_silver_4: "Social media (1x/wk)",
+                pkg_silver_5: "Access to 2 owners/ep",
+                pkg_bronze_1: "Name mention in episode",
+                pkg_bronze_2: "Social media shoutout",
+                pkg_bronze_3: "WhatsApp mention",
+                pkg_bronze_4: "Product gifting opps",
+                btn_select: "Select Plan",
+                sec_categories_title: "Ideal Sponsor Categories",
+                sec_why_title: "Why Sponsor Us?",
+                why_1_title: "Targeted Audience",
+                why_1_desc: "Direct access to business owners and entrepreneurs.",
+                why_2_title: "B2B Networking",
+                why_2_desc: "Sponsors meet 40+ business owners monthly.",
+                why_3_title: "Measurable Results",
+                why_3_desc: "Analytics and reports provided monthly.",
+                why_4_title: "Authentic Engagement",
+                why_4_desc: "Real connections, not just views.",
+                sec_process_title: "Sponsorship Process",
+                proc_1_title: "Contact",
+                proc_1_desc: "Email or WhatsApp us with interest",
+                proc_2_title: "Meeting",
+                proc_2_desc: "Presentation & Media Kit",
+                proc_3_title: "Agreement",
+                proc_3_desc: "Sign contract & finalize payment",
+                proc_4_title: "Activation",
+                proc_4_desc: "Brand integration begins",
+                sec_contact_title: "Get In Touch",
+                contact_sub: "Let's create something amazing together!"
+            },
+            ur: {
+                nav_intro: "Taaruf",
+                nav_concept: "Khayal",
+                nav_packages: "Packages",
+                nav_contact: "Raabta",
+                hero_tagline: "Jahan Karobar aur Mazmil Milte Hain",
+                btn_packages: "Packages Dekhein",
+                btn_learn_more: "Tafseelat",
+                sec_intro_title: "Show Ka Taaruf",
+                intro_desc: "Kreative Vision ek anokha show hai jo travel, khana, networking aur digital marketing ko ek saath jodta hai.",
+                intro_point_1: "10 Business Owner Families",
+                intro_point_2: "Naya Picnic/Farmhouse Location",
+                intro_point_3: "Khana aur Entertainment",
+                intro_point_4: "Business Introductions aur Social Media Promotion",
+                sec_concept_title: "Concept Overview",
+                concept_desc: "Traditional business shows se mukhtalif, Kreative Vision boardrooms aur formal meetings ki ek-tarafi routine ko todta hai.",
+                concept_card_1_title: "Safar",
+                concept_card_1_desc: "Convoy ke zariye destination tak",
+                concept_card_2_title: "Khana aur Maze",
+                concept_card_2_desc: "BBQ, meals, entertainment",
+                concept_card_3_title: "Business",
+                concept_card_3_desc: "Har owner apna business pesh karta hai",
+                concept_card_4_title: "Social Media",
+                concept_card_4_desc: "Live posts, stories, WhatsApp updates",
+                sec_audience_title: "Hamare Naqreen",
+                audience_primary_label: "Primary Audience",
+                audience_secondary_label: "Secondary Audience",
+                sec_packages_title: "Sponsorship Packages",
+                sec_packages_subtitle: "Apne brand ke liye behtareen package chunein",
+                pkg_plat_1: "Exclusive category rights",
+                pkg_plat_2: "Logo har episode ki shuruat aur ikhtitam mein",
+                pkg_plat_3: "Har episode mein 60-second ka dedicated ad",
+                pkg_plat_4: "Host ki zikr (5+ baar har episode mein)",
+                pkg_plat_5: "Har episode ke 10 business owners se raabta",
+                pkg_plat_6: "Mahana 1 dedicated episode",
+                pkg_gold_1: "Logo episode ki shuruat aur ikhtitam mein",
+                pkg_gold_2: "Har episode mein 30-second ka ad slot",
+                pkg_gold_3: "Host ki zikr (3x har episode mein)",
+                pkg_gold_4: "Social media posts (2x har hafte)",
+                pkg_gold_5: "5 business owners se raabta har episode mein",
+                pkg_silver_1: "Logo episode ke ikhtitam mein",
+                pkg_silver_2: "15-second ka ad slot",
+                pkg_silver_3: "Host ki zikr (2x har episode mein)",
+                pkg_silver_4: "Social media posts (1x har hafte)",
+                pkg_silver_5: "2 business owners se raabta",
+                pkg_bronze_1: "Episode mein naam ka zikr",
+                pkg_bronze_2: "Social media shoutout",
+                pkg_bronze_3: "WhatsApp Channel mention",
+                pkg_bronze_4: "Product gifting ke mauqay",
+                btn_select: "Select Karein",
+                sec_categories_title: "Munsib Sponsor Categories",
+                sec_why_title: "Hamari Sponsorship Kyun Karein?",
+                why_1_title: "Targeted Audience",
+                why_1_desc: "Business owners aur entrepreneurs tak direct pohanch",
+                why_2_title: "B2B Networking",
+                why_2_desc: "Sponsors har mahine 40+ business owners se milte hain",
+                why_3_title: "Measurable Results",
+                why_3_desc: "Mahana analytics aur reports",
+                why_4_title: "Authentic Engagement",
+                why_4_desc: "Sirf views nahi, asli connections",
+                sec_process_title: "Sponsorship Ka Tareeqa-e-Kar",
+                proc_1_title: "Raabta",
+                proc_1_desc: "Email ya WhatsApp par raabta karein",
+                proc_2_title: "Meeting",
+                proc_2_desc: "Tafseeli media kit aur analytics",
+                proc_3_title: "Agreement",
+                proc_3_desc: "Sponsorship contract par dastakhat",
+                proc_4_title: "Activation",
+                proc_4_desc: "Brand integration shuru",
+                sec_contact_title: "Aj Hi Raabta Karein",
+                contact_sub: "Aaiye, Mil Kar Kuch Kamaal Karte Hain!"
+            }
+        };
+
+        let currentLang = 'en';
+
+        function toggleLanguage() {
+            currentLang = currentLang === 'en' ? 'ur' : 'en';
+            document.getElementById('current-lang').innerText = currentLang.toUpperCase();
+            document.getElementById('mobile-lang-text').innerText = currentLang === 'en' ? 'Switch to Urdu' : 'Switch to English';
+            
+            const elements = document.querySelectorAll('[data-i18n]');
+            elements.forEach(el => {
+                const key = el.getAttribute('data-i18n');
+                if (translations[currentLang][key]) {
+                    el.innerText = translations[currentLang][key];
+                }
+            });
+
+            // Adjust font for Urdu
+            if (currentLang === 'ur') {
+                document.body.style.fontFamily = "'Noto Nastaliq Urdu', serif"; // Fallback if font not loaded, usually system handles it
+                document.body.style.direction = 'rtl';
+                document.querySelectorAll('.section-title::after').forEach(el => el.style.left = 'auto');
+                document.querySelectorAll('.section-title::after').forEach(el => el.style.right = '0');
+            } else {
+                document.body.style.fontFamily = "'Inter', sans-serif";
+                document.body.style.direction = 'ltr';
+            }
+        }
+
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+        }
+
+        // Navbar Scroll Effect
+        window.addEventListener('scroll', () => {
+            const nav = document.getElementById('navbar');
+            if (window.scrollY > 50) {
+                nav.classList.add('shadow-lg');
+                nav.classList.replace('h-20', 'h-16');
+            } else {
+                nav.classList.remove('shadow-lg');
+                nav.classList.replace('h-16', 'h-20');
+            }
+        });
+    </script>
+</body>
+</html>
+
